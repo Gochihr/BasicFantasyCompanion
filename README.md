@@ -3,6 +3,8 @@
 A browser-based table companion for the **Basic Fantasy Role-Playing Game**
 (Core Rules 4th Edition). Everything runs locally in your browser. There's no
 server and no account, and data is saved in the browser's IndexedDB.
+n**Live app:** https://gochihr.github.io/BasicFantasyCompanion/ (deployed to GitHub
+Pages automatically on every push to `main`).
 
 ## Features
 
