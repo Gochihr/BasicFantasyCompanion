@@ -1,0 +1,8 @@
+node_modules
+dist
+*.local
+.DS_Store
+# Source PDFs you download for reference (keep them out of git)
+reference/*.pdf
+reference/odt/
+*.tsbuildinfo
